@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/portran-slogan-dark-transparent.png" alt="PortRAN — Passive security for the 5G RAN" width="560">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/portran-slogan-dark-transparent.png">
+    <img src="./assets/portran-slogan-light-transparent.png" alt="PortRAN — Passive security for the 5G RAN" width="560">
+  </picture>
 </p>
 
 # PortRAN
